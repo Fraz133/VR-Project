@@ -1,0 +1,23 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDEs
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Project Specific
+data/
+playwright_profile/
+*.log
+crawler/test_*.json
+crawler/playwright_debug*
